@@ -49,9 +49,8 @@ int main()
 		}   
 	// Fill in the code to print out the values (itemNumber and numOfItem) for
 	// each object in the array products.
-        	for(int i = 0; i < line_count; i++) {
-			iptr[i].display();
-		}     
+        	for(int i = 0; i < line_count; i++)
+			iptr[i].display();     
   	//Fill in the code that will release the allocated memory 
 		delete [] iptr;
 

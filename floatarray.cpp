@@ -6,7 +6,7 @@
 // is stored in the private data member called length. The member function
 // GetList is called first so that length can be initialized to zero.
 
-// PLACE YOUR NAME HERE
+// Austin Vu 
 
 #include <iostream>
 #include <fstream>
@@ -34,7 +34,7 @@ int main()
 	ifstream infile;	// Defines a data file
 
 	// Fill in the code to define an object called list of the class FloatList
-	
+		FloatList list;	
 
 	cout << fixed << showpoint;
 
@@ -43,10 +43,10 @@ int main()
 	infile.open("temperatures.txt");
 
 	// Fill in the code that calls the getList function.
-	
+		list.getList(infile);	
 
 	// Fill in the code that calls the printList function.
-	
+		list.printList();
 
 	return 0;
 }
@@ -55,14 +55,26 @@ FloatList::FloatList()
 {
 	// Fill in the code to complete this constructor that
 	// sets the private data member length to 0
+		length = 0;
 }
 
 // Fill in the entire code for the getList function
 // The getList function reads the data values from a data file
 // into the values array of the class FloatList
+void
+FloatList::getList(ifstream ifs&)
+{
+	char tmp[MAX_LENGTH];
+	getline(ifs, tmp);
+	while(!(ifs.eof())) {
+		getline(ifs, tmp);
+		length++;
+	}
 
-
-
+	for(int i = 0; i < length; i++)
+		ifs >> values[i];
+		
+}
 // Fill in the entire code for the printList function
 // The printList function prints to the screen the data in
 // the values array of the class FloatList
