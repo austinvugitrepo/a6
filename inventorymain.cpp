@@ -12,7 +12,7 @@ using namespace std;
 // array of objects (of type Inventory). It will then print these values
 // to the screen.
 
-// PLACE YOUR NAME HERE
+// Austin Vu
 
 // Example: Given the following data file:
 //		986 8
@@ -58,21 +58,44 @@ int main()
 
 	// Fill in the code that will dynamically allocate the array of objects of class Inventory
 	// using line_count as the size
-
-
-	// Fill in the code that will read inventory numbers and number of items
+		Inventory *iptr = new Inventory[line_count]; 
+ 	// Fill in the code that will read inventory numbers and number of items
 	// from the file into the array of objects. 
-	
-
+       		for(int i = 0; i < line_count; i++) {
+			fin >> id;
+			fin >> total;
+			iptr[i].setId(id);
+			iptr[i].setAmount(total);
+		}   
 	// Fill in the code to print out the values (itemNumber and numOfItem) for
 	// each object in the array products.
-	
-	
-
+        	for(int i = 0; i < line_count; i++) {
+			iptr[i].display();
+		}     
   	//Fill in the code that will release the allocated memory 
-	
+	 delete [] iptr;
 	
 	return 0;
 }
 
 // Write the implementations for all the member functions of the class.
+
+void
+Inventory::setId(int item)
+{
+	itemNumber = item;
+}
+
+void
+Inventory::setAmount(int total)
+{
+        numOfItem = total;
+}
+
+
+void
+Inventory::display()
+{
+	cout << itemNumber << " " << numOfItem << endl;
+} 
+	 
