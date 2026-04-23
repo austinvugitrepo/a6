@@ -41,6 +41,17 @@ FloatList::printList() const
 
 
 }
+
+float
+FloatList::findAverage()
+{
+	float sum = 0;
+	for(int i = 0; i < length; i++) 
+		sum += values[i];
+
+	return sum / length;
+
+}
 // Fill in the code for the implementation of the destructor
 FloatList::~FloatList()
 {

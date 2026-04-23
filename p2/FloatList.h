@@ -27,8 +27,8 @@ public:
         FloatList();                            // constructor that sets length to 0.
         ~FloatList();                           // destructor
         void getList(ifstream&);        // Member function that gets data from a file
-        void printList() const;         // Member function that prints data from that
-                                                                // file to the screen.
+        void printList() const;         // Member function that prints data from that file to the screen.
+	float findAverage();
 
 };
 

@@ -17,6 +17,7 @@ int main()
 		list.getList(infile);		 
 	// Fill in the code that calls the printList function.
 		list.printList();
+        cout << "The average temperature is: " << list.findAverage() << endl;
 
 	return 0;
 
