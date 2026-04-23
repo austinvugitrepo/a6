@@ -47,6 +47,7 @@ int main()
 			iptr[i].setId(id);
 			iptr[i].setAmount(total);
 		}   
+		fin.close();
 	// Fill in the code to print out the values (itemNumber and numOfItem) for
 	// each object in the array products.
         	for(int i = 0; i < line_count; i++)
